@@ -1,0 +1,6 @@
+[project]
+name = "devbox"
+version = "1.0.0"
+description = "Serveur MCP devbox : l'agent observe l'application en cours de développement"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3,<3", "httpx>=0.28"]
